@@ -1,0 +1,20 @@
+6568:   c3887:	ba f8 0c             	mov    $0xcf8,%dx
+6570:   c388c:	ba fc 0c             	mov    $0xcfc,%dx
+6587:   c38ad:	ba f8 0c             	mov    $0xcf8,%dx
+6589:   c38b2:	ba fc 0c             	mov    $0xcfc,%dx
+15601:   cfbfc:	75 0e                	jne    0xcfc0c
+15607:   cfc0a:	eb 28                	jmp    0xcfc34
+15609:   cfc0f:	75 0e                	jne    0xcfc1f
+15615:   cfc1d:	eb 15                	jmp    0xcfc34
+15617:   cfc22:	75 0e                	jne    0xcfc32
+15623:   cfc30:	eb 02                	jmp    0xcfc34
+15631:   cfc3e:	75 f5                	jne    0xcfc35
+15668:   cfc8e:	75 03                	jne    0xcfc93
+15675:   cfca2:	75 05                	jne    0xcfca9
+15677:   cfca7:	eb 32                	jmp    0xcfcdb
+15679:   cfcad:	73 07                	jae    0xcfcb6
+15682:   cfcb4:	eb 25                	jmp    0xcfcdb
+15705:   cfcf1:	73 03                	jae    0xcfcf6
+15738:   cfd36:	0f 85 3b ff          	jne    0xcfc75
+15784:   cfd97:	e8 d8 fe             	call   0xcfc72
+55236:   e3ca5:	0d 85 cf             	or     $0xcf85,%ax

@@ -1,0 +1,9 @@
+bitmap 0x3fc0
+ bit6: 64MB
+ bit7: 128MB
+ bit8: 256MB
+ bit9: 512MB
+ bit10: 1024MB
+ bit11: 2048MB
+ bit12: 4096MB
+ bit13: 8192MB

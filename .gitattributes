@@ -1,0 +1,9 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+# Firmware images, dumps and captures are binary — never touch line endings
+*.rom binary
+*.bin binary
+*.gif binary
+*.jpg binary
+*.png binary
+*.tgz binary

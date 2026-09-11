@@ -1,0 +1,73 @@
+warning: No strap specified
+BIT table 'B' not empty!
+Failed to parse BIT table 'B' at 0x023e version 2
+BIT table 'C' not empty!
+Failed to parse BIT table 'C' at 0x0263 version 2
+BIT table 'I' not empty!
+Failed to parse BIT table 'I' at 0x0293 version 1
+BIT 'i' table has strange size: 0x006e > 0x0044
+Unknown chipset detected: 9406
+requested OOB u8 at 0x6df98
+Unknown THERMAL DEVICES table version 0x0
+requested OOB u8 at 0x6cc0b
+Unknown SENSE table version 0x0
+requested OOB u8 at 0x6d644
+Unknown POWER BUDGET table version 0x0
+requested OOB u8 at 0x6759a
+BASE CLOCKS table version 0x0
+requested OOB u8 at 0x6cdbe
+Unknown POWER TOPOLOGY table version 0x0
+requested OOB u8 at 0x6dd77
+Unknown POWER LEAKAGE table version 0x0
+requested OOB u8 at 0x67868
+Unknown PERF TEST SPEC table version 0x0
+requested OOB u8 at 0x6e062
+Unknown THERMAL CHANNEL table version 0x0
+requested OOB u8 at 0x6e10b
+Unknown THERMAL ADJUSTMENT table version 0x0
+requested OOB u8 at 0x6debb
+Unknown THERMAL POLICY table version 0x0
+requested OOB u8 at 0x6e129
+Unknown FAN table version 0x0
+requested OOB u8 at 0x6e163
+Unknown FAN_MGMT table version 0x0
+requested OOB u8 at 0x6e2ff
+Unknown FAN TEST table version 0x0
+Unknown VOLTAGE RAIL table version 0x20
+requested OOB u8 at 0x6a74e
+Unknown LOW POWER table version 0x0
+requested OOB u8 at 0x6a781
+Unknown LOW POWER PCIe table version 0x0
+requested OOB u8 at 0x6a7c2
+Unknown LOW POWER PCIe-PLATFORM table version 0x0
+requested OOB u8 at 0x6a807
+Unknown LOW POWER GR table version 0x0
+requested OOB u8 at 0x6a82a
+Unknown LOW POWER MS table version 0x0
+requested OOB u8 at 0x6a87c
+Unknown LOW POWER DI table version 0x0
+requested OOB u8 at 0x6a8a3
+Unknown LOW POWER GC6 table version 0x0
+requested OOB u8 at 0x6a912
+Unknown LOW POWER PSI table version 0x0
+requested OOB u8 at 0x6e119
+Unknown THERM MONITOR table version 0x0
+requested OOB u8 at 0x741d1
+Unknown OVERCLOCKING table version 0x0
+Unknown FALCON UCODE table version 0x0
+BIT table 'S' not empty!
+Failed to parse BIT table 'S' at 0x03c8 version 2
+BIT table 'U' not empty!
+Failed to parse BIT table 'U' at 0x03e2 version 1
+BIT table 'u' not empty!
+Failed to parse BIT table 'u' at 0x03fb version 1
+BIT table 'V' not empty!
+Failed to parse BIT table 'V' at 0x03e7 version 1
+BIT table 'x' not empty!
+Failed to parse BIT table 'x' at 0x03ed version 1
+DCB table header longer than expected [35 > 27]
+I2C table header longer than expected [6 > 5]
+GPIO table record longer than expected [6 > 5]
+HWINFO ext sig mismatch [0x37]
+Failed to parse FALCON UCODE table at 0x416b, version 0
+

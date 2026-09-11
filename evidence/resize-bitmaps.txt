@@ -1,0 +1,6 @@
+== /sys/bus/pci/devices/0000:01:00.0/resource0_resize
+0000000000000010
+== /sys/bus/pci/devices/0000:01:00.0/resource1_resize
+00000000000001c0
+== /sys/bus/pci/devices/0000:01:00.0/resource3_resize
+0000000000000020

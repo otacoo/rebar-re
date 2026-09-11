@@ -1,0 +1,13 @@
+	Capabilities: [bb0 v1] Physical Resizable BAR
+		BAR 0: current size: 16MB, supported: 16MB
+		BAR 1: current size: 256MB, supported: 64MB 128MB 256MB
+		BAR 3: current size: 32MB, supported: 32MB
+	Capabilities: [c1c v1] Physical Layer 16.0 GT/s
+		Phy16Sta: EquComplete- EquPhase1- EquPhase2- EquPhase3- LinkEquRequest-
+	Capabilities: [d00 v1] Lane Margining at the Receiver
+		PortCap: Uses Driver+
+		PortSta: MargReady- MargSoftReady-
+	Capabilities: [e00 v1] Data Link Feature <?>
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia_drm, nvidia
+

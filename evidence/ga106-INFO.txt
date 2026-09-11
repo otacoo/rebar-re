@@ -1,0 +1,1384 @@
+BIOS size 0x26400 [orig: 0x26400], 2 valid parts:
+
+BIOS part 0 at 0x0 size 0xfe00 [init: 0xfe00]. Sig:
+PCI Expansion ROM Header:
+ROM Header PCIR pointer: 0x0170
+PCIR [rev 0x00 [2.2]]:
+PCI device: 0x10de:0x2520, class 0x030000
+PCIR code type: 0x00 [INTEL_X86], rev 0x0001
+PCIR indicator: 0x00
+
+BIOS part 1 at 0xfe00 size 0x16600 [init: 0x16600]. Sig:
+PCI Expansion ROM Header:
+ROM Header EFI pointer: 0x0050 (subsystem: 0x000b, machine: 0x8664, compression: 0x0001)
+ROM Header PCIR pointer: 0x001c
+PCIR [rev 0x03 [3.0+]]:
+PCI device: 0x0000:0x0000, class 0x000000
+PCIR code type: 0x03 [EFI], rev 0x0000
+PCIR indicator: 0x80
+
+BIOS type: NV04
+
+Subsystem id: 0x4d50:0x4449
+
+BIT table at 0x01b0 version 1.0
+BIT table '2' version 1 at 0x0232 length 0x0004
+BIT table 'B' version 2 at 0x023e length 0x0025
+BIT table 'C' version 2 at 0x0263 length 0x002c
+BIT table 'D' version 1 at 0x028f length 0x0004
+BIT table 'I' version 1 at 0x0293 length 0x0024
+BIT table 'M' version 2 at 0x02b7 length 0x0029
+BIT table 'N' version 0 at 0x0000 length 0x0000
+BIT table 'P' version 2 at 0x02e0 length 0x00e8
+BIT table 'S' version 2 at 0x03c8 length 0x0018
+BIT table 'T' version 1 at 0x03e0 length 0x0002
+BIT table 'U' version 1 at 0x03e2 length 0x0005
+BIT table 'V' version 1 at 0x03e7 length 0x0006
+BIT table 'x' version 1 at 0x03ed length 0x0008
+BIT table 'd' version 1 at 0x03f5 length 0x0002
+BIT table 'p' version 2 at 0x03f7 length 0x0004
+BIT table 'u' version 1 at 0x03fb length 0x000d
+BIT table 'i' version 2 at 0x0408 length 0x006e
+
+Unknown BIT table 'B' version 2
+
+Unknown BIT table 'C' version 2
+
+Unknown BIT table 'I' version 1
+
+Unknown BIT table 'S' version 2
+
+Unknown BIT table 'U' version 1
+
+Unknown BIT table 'V' version 1
+
+Unknown BIT table 'x' version 1
+
+Unknown BIT table 'u' version 1
+
+INFO: BIOS version 0x94.06.01.27.01 from 10/23/20 for unknown chipset
+INFO: features MOBILE, unk07 0xc9 0x21 0xbe 0x01 0x7f 0x02, unk23 0x21, unk24 0x01, unk25 0x10, unk28 0x00 0x80 0x01 0x00 0x00 0x00 0x00 0x00, unk30 775047350110, unk3c 0x00 0x00 0x00 0x00 0x00 0x50 0x23 0x00
+
+BIT table 'P' at 0x1e6, version 2
+0x00: 0x673c9 => PERFORMANCE TABLE
+0x04: 0x67876 => MEMORY TIMINGS MAPPING TABLE
+0x08: 0x693fc => MEMORY TIMINGS TABLE
+0x14: 0x6df98 => THERMAL DEVICES TABLE
+0x20: 0x6aa01 => VOLT MAPPING TABLE
+0x28: 0x6cc0b => POWER SENSE TABLE
+0x2c: 0x6d644 => POWER BUDGET TABLE
+0x38: 0x6759a => POWER BASE CLOCK TABLE
+0x3c: 0x6cdbe => POWER TOPOLOGY TABLE
+0x40: 0x6dd77 => POWER LEAKAGE TABLE
+0x44: 0x67868 => PERF TEST SPEC TABLE
+0x48: 0x6e062 => THERMAL CHANNEL TABLE
+0x4c: 0x6e10b => THERMAL ADJUSTMENT TABLE
+0x50: 0x6debb => THERMAL POLICY TABLE
+0x58: 0x6e129 => FAN COOLERS TABLE
+0x5c: 0x6e163 => POWER FAN_MGMT TABLE
+0x64: 0x6e2ff => FAN TEST TABLE
+0x68: 0x42b1 => VOLTAGE RAIL TABLE
+0x6c: 0x422d => VOLTAGE DEVICE TABLE
+0x70: 0x42c7 => VOLTAGE POLICY TABLE
+0x74: 0x6a74e => LOW POWER TABLE
+0x78: 0x6a781 => LOW POWER PCIe TABLE
+0x7c: 0x6a7c2 => LOW POWER PCIe-PLATFORM TABLE
+0x80: 0x6a807 => LOW POWER GR TABLE
+0x84: 0x6a82a => LOW POWER MS TABLE
+0x88: 0x6a87c => LOW POWER DI TABLE
+0x8c: 0x6a8a3 => LOW POWER GC6 TABLE
+0x90: 0x6a912 => LOW POWER PSI TABLE
+0x94: 0x6e119 => THERM MONITOR TABLE
+0x98: 0x741d1 => OVERCLOCKING TABLE
+0x9c: 0x6a923 => UNKNOWN TABLE
+0xa0: 0x6f20b => UNKNOWN TABLE
+0xa4: 0x6f3b1 => UNKNOWN TABLE
+0xa8: 0x6f426 => UNKNOWN TABLE
+0xac: 0x6f4ec => UNKNOWN TABLE
+0xb0: 0x6f68b => UNKNOWN TABLE
+0xb4: 0x6f6c7 => UNKNOWN TABLE
+0xb8: 0x6f541 => UNKNOWN TABLE
+0xbc: 0x6a9a1 => UNKNOWN TABLE
+0xc0: 0x6a8f6 => UNKNOWN TABLE
+0xc4: 0x6f7d4 => UNKNOWN TABLE
+0xc8: 0x6feaf => UNKNOWN TABLE
+0xcc: 0x73d6b => UNKNOWN TABLE
+0xd0: 0x74126 => UNKNOWN TABLE
+0xd4: 0x6a9d2 => UNKNOWN TABLE
+0xd8: 0x6a9e0 => UNKNOWN TABLE
+0xdc: 0x6e30d => UNKNOWN TABLE
+0xe0: 0x6e32b => UNKNOWN TABLE
+0xe4: 0x6df8d => UNKNOWN TABLE
+
+BIT table 'M' at 0x1da, version 2
+0x01: 0x4038 => RESTRICT TABLE
+0x03: 0x4126 => TYPE TABLE
+0x05: 0xe33b => TRAIN TABLE
+0x07: 0x6 => UNKNOWN TABLE
+0x09: 0xe3ac => TRAIN PATTERN TABLE
+0x0b: 0x6 => UNKNOWN TABLE
+0x0d: 0x5058 => UNK0D TABLE
+0x11: 0x84ed => UNKNOWN TABLE
+0x15: 0x84f9 => UNKNOWN TABLE
+0x19: 0xf55f => UNKNOWN TABLE
+0x1b: 0x6 => UNKNOWN TABLE
+0x1d: 0x4601 => UNKNOWN TABLE
+0x21: 0x4705 => UNKNOWN TABLE
+0x25: 0x4889 => UNKNOWN TABLE
+
+BIT table 'D' at 0x1ce, version 1
+0x00: 0x5068 => D UNK0
+
+BIT table 'T' at 0x1f2, version 1
+0x00: 0x5221 => TMDS INFO TABLE
+
+BIT table 'd' at 0x20a, version 1
+0x00: 0x7965 => d DP INFO
+
+BIT table 'p' at 0x210, version 2
+0x00: 0x7416b => FALCON UCODE TABLE
+
+DCB table at 0x58d0 version 4.1 unk16 0xc1
+DCB 0: type 6 [DP] I2C 3 heads 0 1 2 3 CONN 0 [0x46] conntag 0 LOCAL unk02_6 2 OR 0 links 0 BW UNK3 lanes 2
+DCB 1: type 2 [TMDS] I2C 3 heads 0 1 2 3 CONN 0 [0x46] conntag 0 LOCAL OR 0 links 0 HDMI
+DCB 2: type 6 [DP] I2C 4 heads 0 1 2 3 CONN 1 [0x46] conntag 1 LOCAL unk02_6 2 OR 0 links 1 BW UNK3 lanes 2
+DCB 3: type 2 [TMDS] I2C 4 heads 0 1 2 3 CONN 1 [0x46] conntag 1 LOCAL OR 0 links 1 HDMI
+DCB 5: type 2 [TMDS] I2C 5 heads 0 1 2 3 CONN 2 [0x61] conntag 2 LOCAL OR 1 links 0 HDMI
+DCB 6: type 6 [DP] I2C 6 heads 0 1 2 3 CONN 3 [0x46] conntag 3 LOCAL unk02_6 2 OR 1 links 1 BW UNK3 lanes 2
+DCB 7: type 2 [TMDS] I2C 6 heads 0 1 2 3 CONN 3 [0x46] conntag 3 LOCAL OR 1 links 1 HDMI
+DCB 9: type 2 [TMDS] I2C 7 heads 0 1 2 3 CONN 4 [0x61] conntag 4 LOCAL OR 2 links 0 HDMI
+DCB 10: type 6 [DP] I2C 8 heads 0 1 2 3 CONN 5 [0x46] conntag 5 LOCAL unk02_6 2 OR 2 links 1 BW UNK3 lanes 2
+DCB 11: type 2 [TMDS] I2C 8 heads 0 1 2 3 CONN 5 [0x46] conntag 5 LOCAL OR 2 links 1 HDMI
+DCB 12: type 14 [EOL]
+
+I2C table at 0x5973 version 4.1 defaults 2 0
+I2C 0: type 0x10 [???]
+I2C 1: type 0x30 [???]
+I2C 2: type 0x30 [???]
+I2C 3: type 0x10 [???]
+I2C 4: type 0x10 [???]
+I2C 5: type 0x10 [???]
+I2C 6: type 0x10 [???]
+I2C 7: type 0x10 [???]
+I2C 8: type 0x10 [???]
+I2C 9: type 0x10 [???]
+I2C 10: type 0x00 [VGACR] wr 0xff rd 0x03
+I2C 11: type 0x00 [VGACR] wr 0xff rd 0x03
+I2C 12: type 0x00 [VGACR] wr 0xff rd 0x03
+I2C 13: type 0x00 [VGACR] wr 0xff rd 0x03
+I2C 14: type 0x00 [VGACR] wr 0xff rd 0x03
+
+GPIO table at 0x4048 version 4.1
+GPIO 0: line 0 tag 0x81 [VID_PWM0] OUT DEF 0 param 1 gpio: normal SPEC_OUT 0x5d [PWM_1]
+GPIO 1: line 1 tag 0xb6 [???] LOG 2/1 DEF 0 gpio: normal
+GPIO 2: line 2 tag 0xb5 [???] IN NEG DEF 0 gpio: normal
+GPIO 3: line 3 tag 0xd1 [???] IN DEF 0 param 1 gpio: normal
+GPIO 4: line 4 tag 0xc9 [???] LOG 0/3 DEF 1 gpio: normal
+GPIO 5: line 5 tag 0x29 [FRAMELOCK_DAUGHTER_CARD_INTERRUPT] IN DEF 0 gpio: normal
+GPIO 6: line 6 tag 0x7a [ATX_FORCE_LOW_PWR] LOG 1/2 DEF 0 gpio: normal
+GPIO 7: line 7 tag 0x21 [PANEL_BACKLIGHT_LEVEL] OUT DEF 0 HW gpio: normal SPEC_OUT 0x84 [SOR1_PANEL_BACKLIGHT_LEVEL]
+GPIO 8: line 8 tag 0x18 [MEM_VOLTAGE] OUT DEF 0 gpio: normal
+GPIO 9: line 9 tag 0x49 [THERM_ALERT_OUT] OUT NEG DEF 0 gpio: normal SPEC_OUT 0x59 [FAN_ALERT]
+GPIO 11: line 11 tag 0x01 [PANEL_POWER] OUT DEF 1 gpio: normal
+GPIO 12: line 12 tag 0x2b [HW_SLOWDOWN_ENABLE] IN NEG DEF 0 gpio: normal SPEC_IN 0x07 [???]
+GPIO 13: line 13 tag 0x3d [FAN_TACH] IN DEF 0 gpio: normal SPEC_IN 0x17 [FAN_TACH]
+GPIO 14: line 14 tag 0x07 [HPD_0] IN NEG DEF 0 gpio: normal SPEC_IN 0x00 [AUXCH_HPD_0]
+GPIO 15: line 15 tag 0x08 [HPD_1] IN NEG DEF 0 gpio: normal SPEC_IN 0x01 [AUXCH_HPD_1]
+GPIO 16: line 16 tag 0x09 [FAN_PWM] IN DEF 0 HW gpio: normal
+GPIO 17: line 17 tag 0x52 [HPD_3] IN NEG DEF 0 gpio: normal SPEC_IN 0x03 [AUXCH_HPD_3]
+GPIO 18: line 18 tag 0x5e [HPD_4] IN NEG DEF 0 gpio: normal SPEC_IN 0x04 [AUXCH_HPD_4]
+GPIO 19: line 19 tag 0x0f [STEREO_TOGGLE] OUT DEF 0 gpio: normal SPEC_OUT 0x48 [STEREO_0]
+GPIO 21: line 21 tag 0x00 [PANEL_BACKLIGHT_ON] OUT DEF 0 gpio: normal SPEC_OUT 0x86 [SOR1_PANEL_BACKLIGHT_ON]
+GPIO 22: line 22 tag 0xd4 [???] OUT DEF 0 gpio: normal SPEC_OUT 0x5a [THERMAL_LOAD_STEP_0]
+GPIO 24: line 24 tag 0x5f [HPD_5] IN NEG DEF 0 gpio: normal SPEC_IN 0x05 [AUXCH_HPD_5]
+GPIO 25: line 25 tag 0x7f [RESERVED_7F] OUT NEG DEF 0 gpio: normal
+GPIO 26: line 26 tag 0xe2 [???] OUT DEF 0 gpio: normal
+GPIO 27: line 27 tag 0x51 [HPD_2] IN NEG DEF 0 gpio: normal SPEC_IN 0x02 [AUXCH_HPD_2]
+GPIO 29: line 29 tag 0xdd [???] OUT DEF 1 gpio: normal
+GPIO 32: line 32 tag 0x40 [SLI_SENSE_0] OUT DEF 0 gpio: normal SPEC_OUT 0x41 [NVIO_SLI_SENSE_1] SPEC_IN 0x09 [RASTER_SYNC_1] gsync 1
+GPIO 33: line 33 tag 0x43 [SWAP_RDY_OUT] OUT NEG DEF 0 gpio: normal SPEC_OUT 0x50 [SWAP_READY_OUT_0]
+GPIO 34: line 34 tag 0x42 [SWAP_RDY_SYNC_A] IN DEF 0 gpio: normal SPEC_IN 0x10 [SWAP_READY_0] gsync 1
+GPIO 35: line 35 tag 0xd9 [???] OUT DEF 0 gpio: normal
+
+EXTDEV table at 0x59b5 version 4.0 unk04 0x01
+EXTDEV 0: type 0xa0 [INTERNAL_A0] at 0xaa defbus 0
+EXTDEV 1: type 0x4e [INA3221] at 0x80 defbus 0
+EXTDEV 2: type 0x4e [INA3221] at 0x82 defbus 0
+EXTDEV 3: type 0x4e [INA3221] at 0x84 defbus 0
+EXTDEV 4: type 0x4e [INA3221] at 0x86 defbus 0
+EXTDEV 5: type 0x4c [INA219] at 0x88 defbus 0
+EXTDEV 6: type 0x45 [???] at 0x4a defbus 0
+EXTDEV 7: type 0x45 [???] at 0x4e defbus 0
+EXTDEV 8: type 0x45 [???] at 0x38 defbus 0
+EXTDEV 9: type 0x45 [???] at 0x48 defbus 0
+EXTDEV 10: type 0xa0 [INTERNAL_A0] at 0xaa defbus 1
+EXTDEV 11: type 0x62 [???] at 0x44 defbus 1
+EXTDEV 12: type 0x61 [???] at 0x40 defbus 1
+EXTDEV 13: type 0x62 [???] at 0x46 defbus 1
+EXTDEV 14: type 0x4a [???] at 0xe0 defbus 1
+EXTDEV 15: type 0x0e [???] at 0x98 defbus 0
+
+CONN table at 0x5a3a version 4.0
+CONN 0: type 0x46 [DP] tag 0 HPD_0
+CONN 1: type 0x46 [DP] tag 1 HPD_1
+CONN 2: type 0x61 [HDMI] tag 2 HPD_2
+CONN 3: type 0x46 [DP] tag 3 HPD_3
+CONN 4: type 0x61 [HDMI] tag 4 HPD_4
+CONN 5: type 0x46 [DP] tag 5 HPD_5
+
+MEM TYPE table at 0x4126, version 10, 16 entries
+Detected ram type: Missing strap_peek!
+    00: Ram type: GDDR6
+    01: Ram type: GDDR6
+    02: Ram type: GDDR6
+    03: Ram type: GDDR6
+    04: Ram type: GDDR6
+    05: Ram type: GDDR6
+    06: Ram type: GDDR6
+    07: Ram type: GDDR6
+    08: Ram type: GDDR6
+    09: Ram type: GDDR6
+    10: Ram type: GDDR6
+    11: Ram type: GDDR6
+    12: Ram type: GDDR6
+    13: Ram type: GDDR6
+    14: Ram type: GDDR6
+    15: Ram type: GDDR6
+
+MEM TRAIN table at 0xe33b, version 0
+Training clock: 0MHz
+
+Type | 
+------
+
+MEM TRAIN PATTERN table at 0xe3ac, version 0
+UNK0D table at 0x5058, version 10
+
+Failed to parse THERMAL DEVICES table at 0x6df98, version 0
+Failed to parse SENSE table at 0x6cc0b, version 0
+Failed to parse BUDGET table at 0x6d644, version 0
+Failed to parse BASE CLOCK table at 0x6759a, version 0
+Failed to parse POWER TOPOLOGY table at 0x6cdbe, version 0
+Failed to parse POWER LEAKAGE table at 0x6dd77, version 0
+Failed to parse PERF TEST SPEC table at 0x67868, version 0
+Failed to parse THERMAL CHANNEL table at 0x6e062, version 0
+Failed to parse THERMAL ADJUSTMENT table at 0x6e10b, version 0
+Failed to parse THERMAL POLICY table at 0x6debb, version 0
+Failed to parse FAN table at 0x6e129, version 0
+Failed to parse FAN_MGMT table at 0x6e163, version 0
+Failed to parse FAN TEST table at 0x6e2ff, version 0
+Failed to parse VOLTAGE RAIL table at 0x42b1, version 20
+VOLTAGE DEVICE table at 0x422d, version 10
+
+VOLTAGE POLICY table at 0x42c7, version 10
+
+Failed to parse LOW POWER table at 0x6a74e, version 0
+Failed to parse LOW POWER PCIe table at 0x6a781, version 0
+Failed to parse LOW POWER PCIe-PLATFORM table at 0x6a7c2, version 0
+Failed to parse LOW POWER GR table at 0x6a807, version 0
+Failed to parse LOW POWER MS table at 0x6a82a, version 0
+Failed to parse LOW POWER DI table at 0x6a87c, version 0
+Failed to parse LOW POWER GC6 table at 0x6a8a3, version 0
+Failed to parse LOW POWER PSI table at 0x6a912, version 0
+Failed to parse THERM MONITOR table at 0x6e119, version 0
+Failed to parse OVERCLOCKING table at 0x741d1, version 0
+TMDS INFO table at 0x5221, version 20
+
+d DP INFO table at 0x7965, version 42
+ -- flags 0x04
+ -- regular_vswing 0x2320, low_vswing 0x2320
+ -- DP INFO TARGET TABLE entries:
+    [0] key 0xf410006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x6992 => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x6962 {
+       0x1e [8.1G ] => 0x6cb2
+       0x14 [5.4G ] => 0x6cc3
+       0x10 [???] => 0x6cd4
+       0x0c [???] => 0x6ce5
+                                  }
+     0x6dd3 => enable_spread
+     0x6dc2 => disable_spread
+     0x681b => disable_lt
+    [1] key 0xf810006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x69aa => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x697a {
+       0x1e [8.1G ] => 0x6d3a
+       0x14 [5.4G ] => 0x6d4b
+       0x10 [???] => 0x6d5c
+       0x0c [???] => 0x6d6d
+                                  }
+     0x6df5 => enable_spread
+     0x6de4 => disable_spread
+     0x6e06 => disable_lt
+    [2] key 0xf420006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x6ed2 => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x6ea2 {
+       0x1e [8.1G ] => 0x71f2
+       0x14 [5.4G ] => 0x7203
+       0x10 [???] => 0x7214
+       0x0c [???] => 0x7225
+                                  }
+     0x7313 => enable_spread
+     0x7302 => disable_spread
+     0x681b => disable_lt
+    [3] key 0xf820006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x6eea => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x6eba {
+       0x1e [8.1G ] => 0x727a
+       0x14 [5.4G ] => 0x728b
+       0x10 [???] => 0x729c
+       0x0c [???] => 0x72ad
+                                  }
+     0x7335 => enable_spread
+     0x7324 => disable_spread
+     0x7346 => disable_lt
+    [4] key 0xf440006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x7412 => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x73e2 {
+       0x1e [8.1G ] => 0x7732
+       0x14 [5.4G ] => 0x7743
+       0x10 [???] => 0x7754
+       0x0c [???] => 0x7765
+                                  }
+     0x7853 => enable_spread
+     0x7842 => disable_spread
+     0x681b => disable_lt
+    [5] key 0xf840006, flags 0x2, level_entry_table_index 0, hbr2_min_vdt_index 255
+     0x742a => before_link_training
+     0x67bf => after_link_training
+     before_link_speed[] = 0x73fa {
+       0x1e [8.1G ] => 0x77ba
+       0x14 [5.4G ] => 0x77cb
+       0x10 [???] => 0x77dc
+       0x0c [???] => 0x77ed
+                                  }
+     0x7875 => enable_spread
+     0x7864 => disable_spread
+     0x7886 => disable_lt
+    [6] <null>
+ -- DP INFO LEVEL TABLE entries:
+    [0] DP INFO LEVEL TABLE:
+     00: DriveCurrent 0x14, PreEmphasis 0x00, TxPu 0x02
+     01: DriveCurrent 0x19, PreEmphasis 0x0a, TxPu 0x03
+     02: DriveCurrent 0x1e, PreEmphasis 0x14, TxPu 0x04
+     03: DriveCurrent 0x2c, PreEmphasis 0x2f, TxPu 0x06
+     04: DriveCurrent 0x1e, PreEmphasis 0x00, TxPu 0x03
+     05: DriveCurrent 0x25, PreEmphasis 0x0f, TxPu 0x04
+     06: DriveCurrent 0x2f, PreEmphasis 0x25, TxPu 0x06
+     07: DriveCurrent 0x28, PreEmphasis 0x00, TxPu 0x04
+     08: DriveCurrent 0x32, PreEmphasis 0x14, TxPu 0x06
+     09: DriveCurrent 0x3c, PreEmphasis 0x00, TxPu 0x06
+    [1] DP INFO LEVEL TABLE:
+     00: DriveCurrent 0x14, PreEmphasis 0x00, TxPu 0x02
+     01: DriveCurrent 0x19, PreEmphasis 0x0a, TxPu 0x03
+     02: DriveCurrent 0x1e, PreEmphasis 0x14, TxPu 0x04
+     03: DriveCurrent 0x2b, PreEmphasis 0x28, TxPu 0x06
+     04: DriveCurrent 0x1e, PreEmphasis 0x00, TxPu 0x03
+     05: DriveCurrent 0x25, PreEmphasis 0x0f, TxPu 0x04
+     06: DriveCurrent 0x2f, PreEmphasis 0x21, TxPu 0x06
+     07: DriveCurrent 0x28, PreEmphasis 0x00, TxPu 0x04
+     08: DriveCurrent 0x32, PreEmphasis 0x14, TxPu 0x06
+     09: DriveCurrent 0x3c, PreEmphasis 0x00, TxPu 0x06
+    [2] DP INFO LEVEL TABLE:
+     00: DriveCurrent 0x14, PreEmphasis 0x00, TxPu 0x02
+     01: DriveCurrent 0x19, PreEmphasis 0x0a, TxPu 0x03
+     02: DriveCurrent 0x1e, PreEmphasis 0x14, TxPu 0x04
+     03: DriveCurrent 0x2b, PreEmphasis 0x28, TxPu 0x06
+     04: DriveCurrent 0x1e, PreEmphasis 0x00, TxPu 0x03
+     05: DriveCurrent 0x25, PreEmphasis 0x0f, TxPu 0x04
+     06: DriveCurrent 0x2f, PreEmphasis 0x21, TxPu 0x06
+     07: DriveCurrent 0x28, PreEmphasis 0x00, TxPu 0x04
+     08: DriveCurrent 0x32, PreEmphasis 0x14, TxPu 0x06
+     09: DriveCurrent 0x3c, PreEmphasis 0x00, TxPu 0x06
+    [3] DP INFO LEVEL TABLE:
+     00: DriveCurrent 0x0f, PreEmphasis 0x00, TxPu 0x02
+     01: DriveCurrent 0x16, PreEmphasis 0x09, TxPu 0x03
+     02: DriveCurrent 0x1d, PreEmphasis 0x0e, TxPu 0x04
+     03: DriveCurrent 0x27, PreEmphasis 0x12, TxPu 0x06
+     04: DriveCurrent 0x17, PreEmphasis 0x00, TxPu 0x03
+     05: DriveCurrent 0x21, PreEmphasis 0x09, TxPu 0x04
+     06: DriveCurrent 0x27, PreEmphasis 0x0e, TxPu 0x06
+     07: DriveCurrent 0x1f, PreEmphasis 0x00, TxPu 0x04
+     08: DriveCurrent 0x27, PreEmphasis 0x09, TxPu 0x06
+     09: DriveCurrent 0x27, PreEmphasis 0x00, TxPu 0x06
+
+PLL limits table at 0xef66, version 0
+
+Init script table at 0x3fc8: 0 main scripts
+
+Display script table at 0x4f29, version 0x22:
+
+Subtable 0 at 0x5a7f, type 0x2, mask 0x2010f41, 2 configs:
+Scripts: 0x665e 0x665f 0x6660
+Config 0: match: 0x00ff, clkcmp[0]: 0x5a97, clkcmp[1]: 0x5aa7
+Config 1: match: 0x0105, clkcmp[0]: 0x5a97, clkcmp[1]: 0x5aa7
+
+Subtable 1 at 0x5cab, type 0x2, mask 0x1010f81, 1 configs:
+Scripts: 0x665e 0x665f 0x5e55
+Config 0: match: 0x00ff, clkcmp[0]: 0x5cbd, clkcmp[1]: 0x5ccd
+
+Subtable 2 at 0x5e5d, type 0x2, mask 0x2010f42, 2 configs:
+Scripts: 0x665e 0x665f 0x6660
+Config 0: match: 0x00ff, clkcmp[0]: 0x5e75, clkcmp[1]: 0x5e85
+Config 1: match: 0x0105, clkcmp[0]: 0x5e75, clkcmp[1]: 0x5e85
+
+Subtable 3 at 0x6089, type 0x2, mask 0x1010f82, 1 configs:
+Scripts: 0x665e 0x665f 0x6233
+Config 0: match: 0x00ff, clkcmp[0]: 0x609b, clkcmp[1]: 0x60ab
+
+Subtable 4 at 0x623b, type 0x2, mask 0x2010f44, 2 configs:
+Scripts: 0x665e 0x665f 0x6660
+Config 0: match: 0x00ff, clkcmp[0]: 0x6253, clkcmp[1]: 0x6263
+Config 1: match: 0x0105, clkcmp[0]: 0x6253, clkcmp[1]: 0x6263
+
+Subtable 5 at 0x6467, type 0x2, mask 0x1010f84, 1 configs:
+Scripts: 0x665e 0x665f 0x6611
+Config 0: match: 0x00ff, clkcmp[0]: 0x6479, clkcmp[1]: 0x6489
+
+Subtable 7 at 0x68ec, type 0x6, mask 0x4010f41, 4 configs:
+Scripts: 0x78f1 0x78f2 0x6e0e
+Config 0: match: 0x0008, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 1: match: 0x0208, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 2: match: 0x0009, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 3: match: 0x0209, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+
+Subtable 8 at 0x6910, type 0x6, mask 0x4010f81, 4 configs:
+Scripts: 0x78f1 0x78f2 0x78f3
+Config 0: match: 0x0008, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 1: match: 0x0208, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 2: match: 0x0009, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+Config 3: match: 0x0209, clkcmp[0]: 0x6934, clkcmp[1]: 0x6938
+
+Subtable 9 at 0x6e2c, type 0x6, mask 0x4010f42, 4 configs:
+Scripts: 0x78f1 0x78f2 0x78f3
+Config 0: match: 0x0008, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 1: match: 0x0208, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 2: match: 0x0009, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 3: match: 0x0209, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+
+Subtable 10 at 0x6e50, type 0x6, mask 0x4010f82, 4 configs:
+Scripts: 0x78f1 0x78f2 0x734e
+Config 0: match: 0x0008, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 1: match: 0x0208, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 2: match: 0x0009, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+Config 3: match: 0x0209, clkcmp[0]: 0x6e74, clkcmp[1]: 0x6e78
+
+Subtable 11 at 0x736c, type 0x6, mask 0x4010f44, 4 configs:
+Scripts: 0x78f1 0x78f2 0x78f3
+Config 0: match: 0x0008, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 1: match: 0x0208, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 2: match: 0x0009, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 3: match: 0x0209, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+
+Subtable 12 at 0x7390, type 0x6, mask 0x4010f84, 4 configs:
+Scripts: 0x78f1 0x78f2 0x788e
+Config 0: match: 0x0008, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 1: match: 0x0208, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 2: match: 0x0009, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+Config 3: match: 0x0209, clkcmp[0]: 0x73b4, clkcmp[1]: 0x73b8
+
+
+Display Clock Comparison Arrays:
+0x5a97:  34001 kHz -> script at 0x5c2b
+0x5a9b:  16501 kHz -> script at 0x5bab
+0x5a9f:   6501 kHz -> script at 0x5b2b
+0x5aa3:      0 kHz -> script at 0x5aab
+0x5aa7:      0 kHz -> script at 0x5871
+0x5cbd:  34001 kHz -> script at 0x5df4
+0x5cc1:  16501 kHz -> script at 0x5d93
+0x5cc5:   6501 kHz -> script at 0x5d32
+0x5cc9:      0 kHz -> script at 0x5cd1
+0x5ccd:      0 kHz -> script at 0x5871
+0x5e75:  34001 kHz -> script at 0x6009
+0x5e79:  16501 kHz -> script at 0x5f89
+0x5e7d:   6501 kHz -> script at 0x5f09
+0x5e81:      0 kHz -> script at 0x5e89
+0x5e85:      0 kHz -> script at 0x5871
+0x609b:  34001 kHz -> script at 0x61d2
+0x609f:  16501 kHz -> script at 0x6171
+0x60a3:   6501 kHz -> script at 0x6110
+0x60a7:      0 kHz -> script at 0x60af
+0x60ab:      0 kHz -> script at 0x5871
+0x6253:  34001 kHz -> script at 0x63e7
+0x6257:  16501 kHz -> script at 0x6367
+0x625b:   6501 kHz -> script at 0x62e7
+0x625f:      0 kHz -> script at 0x6267
+0x6263:      0 kHz -> script at 0x5871
+0x6479:  34001 kHz -> script at 0x65b0
+0x647d:  16501 kHz -> script at 0x654f
+0x6481:   6501 kHz -> script at 0x64ee
+0x6485:      0 kHz -> script at 0x648d
+0x6489:      0 kHz -> script at 0x5871
+0x6934:      0 kHz -> script at 0x6c72
+0x6938:      0 kHz -> script at 0x681a
+0x6e74:      0 kHz -> script at 0x71b2
+0x6e78:      0 kHz -> script at 0x681a
+0x73b4:      0 kHz -> script at 0x76f2
+0x73b8:      0 kHz -> script at 0x681a
+
+Display script at 0x5871:
+0x00005871: 5b 78 58                                       CALL	0x5878
+0x00005874: 5b 7d 58                                       CALL	0x587d
+0x00005877: 71                                             DONE
+
+Subroutine at 0x5878:
+0x00005878: 56 00 ff                                       CONDITION_TIME	0x00 0xff
+0x0000587b: 72                                             RESUME
+0x0000587c: 71                                             DONE
+
+Subroutine at 0x587d:
+0x0000587d: 6e 0c c1 61 40 fe ff ff ff 00 00 00 00         NV_REG	R[0x4061c10c] &= 0xfffffffe |= 0x00000000
+0x0000588a: 6e 40 65 61 80 fe ff ff ff 00 00 00 00         NV_REG	R[0x80616540] &= 0xfffffffe |= 0x00000000
+0x00005897: 71                                             DONE
+
+Display script at 0x5aab:
+0x00005aab: 5b 98 58                                       CALL	0x5898
+0x00005aae: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005ab7: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x00005ac0: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005ac9: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x00005ad2: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005adf: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005aec: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x00005af9: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x00005b06: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005b0f: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005b18: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005b21: 5b 46 58                                       CALL	0x5846
+0x00005b24: 5b 64 39                                       CALL	0x3964
+0x00005b27: 5b 6d 58                                       CALL	0x586d
+0x00005b2a: 71                                             DONE
+
+Subroutine at 0x5898:
+0x00005898: 6e 00 23 61 40 ff ff 80 fc 00 00 23 00         NV_REG	R[0x40612300] &= 0xfc80ffff |= 0x00230000
+0x000058a5: 71                                             DONE
+
+Subroutine at 0x5846:
+0x00005846: 7a 14 c0 61 40 01 00 c2 0d                     ZM_REG	R[0x4061c014] = 0x0dc20001
+0x0000584f: 74 05 00                                       TIME	0x0005
+0x00005852: 6e 14 c0 61 40 ff ff bf ff 00 00 00 00         NV_REG	R[0x4061c014] &= 0xffbfffff |= 0x00000000
+0x0000585f: 6e e4 c5 61 40 fe ff ff ff 00 00 00 00         NV_REG	R[0x4061c5e4] &= 0xfffffffe |= 0x00000000
+0x0000586c: 71                                             DONE
+
+Subroutine at 0x3964:
+0x00003964: 6e 08 23 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612308] &= 0xffffffbf |= 0x00000040
+0x00003971: 74 05 00                                       TIME	0x0005
+0x00003974: 6e 08 23 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612308] &= 0xffffefff |= 0x00001000
+0x00003981: 6e 08 23 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612308] &= 0xfffff0ff |= 0x00000800
+0x0000398e: 74 64 00                                       TIME	0x0064
+0x00003991: 75 01                                          CONDITION	0x01
+0x00003993: 38                                             NOT
+0x00003994: 47 08 23 61 00 00 08 00 00                     ANDN_REG	R[0x612308] &= ~0x00000800
+0x0000399d: 72                                             RESUME
+0x0000399e: 48 08 23 61 00 00 04 00 00                     OR_REG	R[0x612308] |= 0x00000400
+0x000039a7: 74 64 00                                       TIME	0x0064
+0x000039aa: 75 01                                          CONDITION	0x01
+0x000039ac: 38                                             NOT
+0x000039ad: 47 08 23 61 00 00 04 00 00                     ANDN_REG	R[0x612308] &= ~0x00000400
+0x000039b6: 72                                             RESUME
+0x000039b7: 48 08 23 61 00 00 02 00 00                     OR_REG	R[0x612308] |= 0x00000200
+0x000039c0: 74 64 00                                       TIME	0x0064
+0x000039c3: 75 01                                          CONDITION	0x01
+0x000039c5: 38                                             NOT
+0x000039c6: 47 08 23 61 00 00 02 00 00                     ANDN_REG	R[0x612308] &= ~0x00000200
+0x000039cf: 72                                             RESUME
+0x000039d0: 48 08 23 61 00 00 01 00 00                     OR_REG	R[0x612308] |= 0x00000100
+0x000039d9: 74 64 00                                       TIME	0x0064
+0x000039dc: 75 01                                          CONDITION	0x01
+0x000039de: 97 08 23 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612308] & ~0xfffff0ff += 0x00000100
+0x000039eb: 72                                             RESUME
+0x000039ec: 6e 08 23 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612308] &= 0xffffffbf |= 0x00000000
+0x000039f9: 71                                             DONE
+
+Subroutine at 0x586d:
+0x0000586d: 5b 98 66                                       CALL	0x6698
+0x00005870: 71                                             DONE
+
+Subroutine at 0x6698:
+0x00006698: 58 40 c0 61 40 10                              ZM_REG_SEQUENCE	0x10
+0x0000669e: 00 00 00 00                                    		R[0x4061c040] = 0x00000000
+0x000066a2: 01 00 00 00                                    		R[0x4061c044] = 0x00000001
+0x000066a6: 00 80 04 00                                    		R[0x4061c048] = 0x00048000
+0x000066aa: 00 80 00 00                                    		R[0x4061c04c] = 0x00008000
+0x000066ae: 00 80 00 00                                    		R[0x4061c050] = 0x00008000
+0x000066b2: 00 80 00 00                                    		R[0x4061c054] = 0x00008000
+0x000066b6: 00 80 00 00                                    		R[0x4061c058] = 0x00008000
+0x000066ba: 00 80 00 00                                    		R[0x4061c05c] = 0x00008000
+0x000066be: 01 00 00 00                                    		R[0x4061c060] = 0x00000001
+0x000066c2: 00 00 0c 00                                    		R[0x4061c064] = 0x000c0000
+0x000066c6: 01 80 02 00                                    		R[0x4061c068] = 0x00028001
+0x000066ca: 00 80 00 00                                    		R[0x4061c06c] = 0x00008000
+0x000066ce: 00 80 00 00                                    		R[0x4061c070] = 0x00008000
+0x000066d2: 00 80 00 00                                    		R[0x4061c074] = 0x00008000
+0x000066d6: 00 80 00 00                                    		R[0x4061c078] = 0x00008000
+0x000066da: 00 80 00 00                                    		R[0x4061c07c] = 0x00008000
+0x000066de: 71                                             DONE
+
+Display script at 0x5b2b:
+0x00005b2b: 5b a6 58                                       CALL	0x58a6
+0x00005b2e: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005b37: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x00005b40: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005b49: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x00005b52: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005b5f: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005b6c: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x00005b79: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x00005b86: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005b8f: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005b98: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005ba1: 5b 46 58                                       CALL	0x5846
+0x00005ba4: 5b 64 39                                       CALL	0x3964
+0x00005ba7: 5b 6d 58                                       CALL	0x586d
+0x00005baa: 71                                             DONE
+
+Subroutine at 0x58a6:
+0x000058a6: 6e 00 23 61 40 ff ff 80 fc 00 00 27 00         NV_REG	R[0x40612300] &= 0xfc80ffff |= 0x00270000
+0x000058b3: 71                                             DONE
+
+Display script at 0x5bab:
+0x00005bab: 5b b4 58                                       CALL	0x58b4
+0x00005bae: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00005bb7: 7a 98 c1 61 40 3f 3f 3f 3f                     ZM_REG	R[0x4061c198] = 0x3f3f3f3f
+0x00005bc0: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00005bc9: 7a a0 c1 61 40 0a 0a 0a 0a                     ZM_REG	R[0x4061c1a0] = 0x0a0a0a0a
+0x00005bd2: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005bdf: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005bec: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00005bf9: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00005c06: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005c0f: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005c18: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00005c21: 5b 46 58                                       CALL	0x5846
+0x00005c24: 5b 64 39                                       CALL	0x3964
+0x00005c27: 5b 6d 58                                       CALL	0x586d
+0x00005c2a: 71                                             DONE
+
+Subroutine at 0x58b4:
+0x000058b4: 6e 00 23 61 40 ff ff 80 fc 00 00 2b 00         NV_REG	R[0x40612300] &= 0xfc80ffff |= 0x002b0000
+0x000058c1: 71                                             DONE
+
+Display script at 0x5c2b:
+0x00005c2b: 5b c2 58                                       CALL	0x58c2
+0x00005c2e: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00005c37: 7a 98 c1 61 40 3d 3e 3f 3a                     ZM_REG	R[0x4061c198] = 0x3a3f3e3d
+0x00005c40: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00005c49: 7a a0 c1 61 40 05 05 05 05                     ZM_REG	R[0x4061c1a0] = 0x05050505
+0x00005c52: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005c5f: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005c6c: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00005c79: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00005c86: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005c8f: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005c98: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00005ca1: 5b 46 58                                       CALL	0x5846
+0x00005ca4: 5b 64 39                                       CALL	0x3964
+0x00005ca7: 5b 6d 58                                       CALL	0x586d
+0x00005caa: 71                                             DONE
+
+Subroutine at 0x58c2:
+0x000058c2: 6e 00 23 61 40 ff ff 80 fc 00 00 2f 00         NV_REG	R[0x40612300] &= 0xfc80ffff |= 0x002f0000
+0x000058cf: 71                                             DONE
+
+Display script at 0x5cd1:
+0x00005cd1: 5b 98 58                                       CALL	0x5898
+0x00005cd4: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005cdd: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005ce6: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005cf3: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x00005d00: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x00005d0d: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005d16: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005d1f: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005d28: 5b 46 58                                       CALL	0x5846
+0x00005d2b: 5b fa 39                                       CALL	0x39fa
+0x00005d2e: 5b 6d 58                                       CALL	0x586d
+0x00005d31: 71                                             DONE
+
+Subroutine at 0x39fa:
+0x000039fa: 6e 88 23 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612388] &= 0xffffffbf |= 0x00000040
+0x00003a07: 52 8a fe 01                                    CR		C[0x8a] &= 0xfe |= 0x01
+0x00003a0b: 74 05 00                                       TIME	0x0005
+0x00003a0e: 6e 88 23 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612388] &= 0xffffefff |= 0x00001000
+0x00003a1b: 6e 88 23 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612388] &= 0xfffff0ff |= 0x00000800
+0x00003a28: 74 64 00                                       TIME	0x0064
+0x00003a2b: 75 02                                          CONDITION	0x02
+0x00003a2d: 38                                             NOT
+0x00003a2e: 47 88 23 61 00 00 08 00 00                     ANDN_REG	R[0x612388] &= ~0x00000800
+0x00003a37: 72                                             RESUME
+0x00003a38: 48 88 23 61 00 00 04 00 00                     OR_REG	R[0x612388] |= 0x00000400
+0x00003a41: 74 64 00                                       TIME	0x0064
+0x00003a44: 75 02                                          CONDITION	0x02
+0x00003a46: 38                                             NOT
+0x00003a47: 47 88 23 61 00 00 04 00 00                     ANDN_REG	R[0x612388] &= ~0x00000400
+0x00003a50: 72                                             RESUME
+0x00003a51: 48 88 23 61 00 00 02 00 00                     OR_REG	R[0x612388] |= 0x00000200
+0x00003a5a: 74 64 00                                       TIME	0x0064
+0x00003a5d: 75 02                                          CONDITION	0x02
+0x00003a5f: 38                                             NOT
+0x00003a60: 47 88 23 61 00 00 02 00 00                     ANDN_REG	R[0x612388] &= ~0x00000200
+0x00003a69: 72                                             RESUME
+0x00003a6a: 48 88 23 61 00 00 01 00 00                     OR_REG	R[0x612388] |= 0x00000100
+0x00003a73: 74 64 00                                       TIME	0x0064
+0x00003a76: 75 02                                          CONDITION	0x02
+0x00003a78: 97 88 23 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612388] & ~0xfffff0ff += 0x00000100
+0x00003a85: 72                                             RESUME
+0x00003a86: 6e 88 23 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612388] &= 0xffffffbf |= 0x00000000
+0x00003a93: 71                                             DONE
+
+Display script at 0x5d32:
+0x00005d32: 5b a6 58                                       CALL	0x58a6
+0x00005d35: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005d3e: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005d47: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005d54: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x00005d61: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x00005d6e: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005d77: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005d80: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005d89: 5b 46 58                                       CALL	0x5846
+0x00005d8c: 5b fa 39                                       CALL	0x39fa
+0x00005d8f: 5b 6d 58                                       CALL	0x586d
+0x00005d92: 71                                             DONE
+
+Display script at 0x5d93:
+0x00005d93: 5b b4 58                                       CALL	0x58b4
+0x00005d96: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00005d9f: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00005da8: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005db5: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00005dc2: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00005dcf: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005dd8: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005de1: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00005dea: 5b 46 58                                       CALL	0x5846
+0x00005ded: 5b fa 39                                       CALL	0x39fa
+0x00005df0: 5b 6d 58                                       CALL	0x586d
+0x00005df3: 71                                             DONE
+
+Display script at 0x5df4:
+0x00005df4: 5b c2 58                                       CALL	0x58c2
+0x00005df7: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00005e00: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00005e09: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005e16: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00005e23: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00005e30: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005e39: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005e42: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00005e4b: 5b 46 58                                       CALL	0x5846
+0x00005e4e: 5b fa 39                                       CALL	0x39fa
+0x00005e51: 5b 6d 58                                       CALL	0x586d
+0x00005e54: 71                                             DONE
+
+Display script at 0x5e55:
+0x00005e55: 52 8a fe 00                                    CR		C[0x8a] &= 0xfe |= 0x00
+0x00005e59: 5b 60 66                                       CALL	0x6660
+0x00005e5c: 71                                             DONE
+
+Subroutine at 0x6660:
+0x00006660: 6e 14 c0 61 40 ff ff 3f fa 00 00 c0 01         NV_REG	R[0x4061c014] &= 0xfa3fffff |= 0x01c00000
+0x0000666d: 74 05 00                                       TIME	0x0005
+0x00006670: 6e 14 c0 61 40 f7 ff ff ff 08 00 00 00         NV_REG	R[0x4061c014] &= 0xfffffff7 |= 0x00000008
+0x0000667d: 6e b8 c1 61 40 ff ff 3f 81 00 03 00 08         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x08000300
+0x0000668a: 6e 00 23 61 40 ff ff 83 fc 00 00 00 00         NV_REG	R[0x40612300] &= 0xfc83ffff |= 0x00000000
+0x00006697: 71                                             DONE
+
+Display script at 0x5e89:
+0x00005e89: 5b 98 58                                       CALL	0x5898
+0x00005e8c: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005e95: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x00005e9e: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005ea7: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x00005eb0: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005ebd: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005eca: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x00005ed7: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x00005ee4: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005eed: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005ef6: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005eff: 5b 46 58                                       CALL	0x5846
+0x00005f02: 5b 94 3a                                       CALL	0x3a94
+0x00005f05: 5b 6d 58                                       CALL	0x586d
+0x00005f08: 71                                             DONE
+
+Subroutine at 0x3a94:
+0x00003a94: 6e 08 24 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612408] &= 0xffffffbf |= 0x00000040
+0x00003aa1: 74 05 00                                       TIME	0x0005
+0x00003aa4: 6e 08 24 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612408] &= 0xffffefff |= 0x00001000
+0x00003ab1: 6e 08 24 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612408] &= 0xfffff0ff |= 0x00000800
+0x00003abe: 74 64 00                                       TIME	0x0064
+0x00003ac1: 75 03                                          CONDITION	0x03
+0x00003ac3: 38                                             NOT
+0x00003ac4: 47 08 24 61 00 00 08 00 00                     ANDN_REG	R[0x612408] &= ~0x00000800
+0x00003acd: 72                                             RESUME
+0x00003ace: 48 08 24 61 00 00 04 00 00                     OR_REG	R[0x612408] |= 0x00000400
+0x00003ad7: 74 64 00                                       TIME	0x0064
+0x00003ada: 75 03                                          CONDITION	0x03
+0x00003adc: 38                                             NOT
+0x00003add: 47 08 24 61 00 00 04 00 00                     ANDN_REG	R[0x612408] &= ~0x00000400
+0x00003ae6: 72                                             RESUME
+0x00003ae7: 48 08 24 61 00 00 02 00 00                     OR_REG	R[0x612408] |= 0x00000200
+0x00003af0: 74 64 00                                       TIME	0x0064
+0x00003af3: 75 03                                          CONDITION	0x03
+0x00003af5: 38                                             NOT
+0x00003af6: 47 08 24 61 00 00 02 00 00                     ANDN_REG	R[0x612408] &= ~0x00000200
+0x00003aff: 72                                             RESUME
+0x00003b00: 48 08 24 61 00 00 01 00 00                     OR_REG	R[0x612408] |= 0x00000100
+0x00003b09: 74 64 00                                       TIME	0x0064
+0x00003b0c: 75 03                                          CONDITION	0x03
+0x00003b0e: 97 08 24 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612408] & ~0xfffff0ff += 0x00000100
+0x00003b1b: 72                                             RESUME
+0x00003b1c: 6e 08 24 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612408] &= 0xffffffbf |= 0x00000000
+0x00003b29: 71                                             DONE
+
+Display script at 0x5f09:
+0x00005f09: 5b a6 58                                       CALL	0x58a6
+0x00005f0c: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00005f15: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x00005f1e: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00005f27: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x00005f30: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005f3d: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005f4a: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x00005f57: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x00005f64: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005f6d: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00005f76: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00005f7f: 5b 46 58                                       CALL	0x5846
+0x00005f82: 5b 94 3a                                       CALL	0x3a94
+0x00005f85: 5b 6d 58                                       CALL	0x586d
+0x00005f88: 71                                             DONE
+
+Display script at 0x5f89:
+0x00005f89: 5b b4 58                                       CALL	0x58b4
+0x00005f8c: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00005f95: 7a 98 c1 61 40 3f 3f 3f 3f                     ZM_REG	R[0x4061c198] = 0x3f3f3f3f
+0x00005f9e: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00005fa7: 7a a0 c1 61 40 05 05 05 05                     ZM_REG	R[0x4061c1a0] = 0x05050505
+0x00005fb0: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00005fbd: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00005fca: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00005fd7: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00005fe4: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00005fed: 7a 38 c0 61 40 11 11 00 00                     ZM_REG	R[0x4061c038] = 0x00001111
+0x00005ff6: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00005fff: 5b 46 58                                       CALL	0x5846
+0x00006002: 5b 94 3a                                       CALL	0x3a94
+0x00006005: 5b 6d 58                                       CALL	0x586d
+0x00006008: 71                                             DONE
+
+Display script at 0x6009:
+0x00006009: 5b c2 58                                       CALL	0x58c2
+0x0000600c: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00006015: 7a 98 c1 61 40 3d 3e 3f 3a                     ZM_REG	R[0x4061c198] = 0x3a3f3e3d
+0x0000601e: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00006027: 7a a0 c1 61 40 05 05 05 05                     ZM_REG	R[0x4061c1a0] = 0x05050505
+0x00006030: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x0000603d: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x0000604a: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00006057: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00006064: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x0000606d: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00006076: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x0000607f: 5b 46 58                                       CALL	0x5846
+0x00006082: 5b 94 3a                                       CALL	0x3a94
+0x00006085: 5b 6d 58                                       CALL	0x586d
+0x00006088: 71                                             DONE
+
+Display script at 0x60af:
+0x000060af: 5b 98 58                                       CALL	0x5898
+0x000060b2: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x000060bb: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x000060c4: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x000060d1: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x000060de: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x000060eb: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000060f4: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x000060fd: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00006106: 5b 46 58                                       CALL	0x5846
+0x00006109: 5b 2a 3b                                       CALL	0x3b2a
+0x0000610c: 5b 6d 58                                       CALL	0x586d
+0x0000610f: 71                                             DONE
+
+Subroutine at 0x3b2a:
+0x00003b2a: 6e 88 24 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612488] &= 0xffffffbf |= 0x00000040
+0x00003b37: 52 8a fd 02                                    CR		C[0x8a] &= 0xfd |= 0x02
+0x00003b3b: 74 05 00                                       TIME	0x0005
+0x00003b3e: 6e 88 24 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612488] &= 0xffffefff |= 0x00001000
+0x00003b4b: 6e 88 24 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612488] &= 0xfffff0ff |= 0x00000800
+0x00003b58: 74 64 00                                       TIME	0x0064
+0x00003b5b: 75 04                                          CONDITION	0x04
+0x00003b5d: 38                                             NOT
+0x00003b5e: 47 88 24 61 00 00 08 00 00                     ANDN_REG	R[0x612488] &= ~0x00000800
+0x00003b67: 72                                             RESUME
+0x00003b68: 48 88 24 61 00 00 04 00 00                     OR_REG	R[0x612488] |= 0x00000400
+0x00003b71: 74 64 00                                       TIME	0x0064
+0x00003b74: 75 04                                          CONDITION	0x04
+0x00003b76: 38                                             NOT
+0x00003b77: 47 88 24 61 00 00 04 00 00                     ANDN_REG	R[0x612488] &= ~0x00000400
+0x00003b80: 72                                             RESUME
+0x00003b81: 48 88 24 61 00 00 02 00 00                     OR_REG	R[0x612488] |= 0x00000200
+0x00003b8a: 74 64 00                                       TIME	0x0064
+0x00003b8d: 75 04                                          CONDITION	0x04
+0x00003b8f: 38                                             NOT
+0x00003b90: 47 88 24 61 00 00 02 00 00                     ANDN_REG	R[0x612488] &= ~0x00000200
+0x00003b99: 72                                             RESUME
+0x00003b9a: 48 88 24 61 00 00 01 00 00                     OR_REG	R[0x612488] |= 0x00000100
+0x00003ba3: 74 64 00                                       TIME	0x0064
+0x00003ba6: 75 04                                          CONDITION	0x04
+0x00003ba8: 97 88 24 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612488] & ~0xfffff0ff += 0x00000100
+0x00003bb5: 72                                             RESUME
+0x00003bb6: 6e 88 24 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612488] &= 0xffffffbf |= 0x00000000
+0x00003bc3: 71                                             DONE
+
+Display script at 0x6110:
+0x00006110: 5b a6 58                                       CALL	0x58a6
+0x00006113: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x0000611c: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00006125: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00006132: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x0000613f: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x0000614c: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00006155: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x0000615e: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00006167: 5b 46 58                                       CALL	0x5846
+0x0000616a: 5b 2a 3b                                       CALL	0x3b2a
+0x0000616d: 5b 6d 58                                       CALL	0x586d
+0x00006170: 71                                             DONE
+
+Display script at 0x6171:
+0x00006171: 5b b4 58                                       CALL	0x58b4
+0x00006174: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x0000617d: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00006186: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00006193: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x000061a0: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x000061ad: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000061b6: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x000061bf: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x000061c8: 5b 46 58                                       CALL	0x5846
+0x000061cb: 5b 2a 3b                                       CALL	0x3b2a
+0x000061ce: 5b 6d 58                                       CALL	0x586d
+0x000061d1: 71                                             DONE
+
+Display script at 0x61d2:
+0x000061d2: 5b c2 58                                       CALL	0x58c2
+0x000061d5: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x000061de: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x000061e7: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x000061f4: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00006201: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x0000620e: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00006217: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00006220: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00006229: 5b 46 58                                       CALL	0x5846
+0x0000622c: 5b 2a 3b                                       CALL	0x3b2a
+0x0000622f: 5b 6d 58                                       CALL	0x586d
+0x00006232: 71                                             DONE
+
+Display script at 0x6233:
+0x00006233: 52 8a fd 00                                    CR		C[0x8a] &= 0xfd |= 0x00
+0x00006237: 5b 60 66                                       CALL	0x6660
+0x0000623a: 71                                             DONE
+
+Display script at 0x6267:
+0x00006267: 5b 98 58                                       CALL	0x5898
+0x0000626a: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00006273: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x0000627c: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00006285: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x0000628e: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x0000629b: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x000062a8: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x000062b5: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x000062c2: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000062cb: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x000062d4: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x000062dd: 5b 46 58                                       CALL	0x5846
+0x000062e0: 5b c4 3b                                       CALL	0x3bc4
+0x000062e3: 5b 6d 58                                       CALL	0x586d
+0x000062e6: 71                                             DONE
+
+Subroutine at 0x3bc4:
+0x00003bc4: 6e 08 25 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612508] &= 0xffffffbf |= 0x00000040
+0x00003bd1: 74 05 00                                       TIME	0x0005
+0x00003bd4: 6e 08 25 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612508] &= 0xffffefff |= 0x00001000
+0x00003be1: 6e 08 25 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612508] &= 0xfffff0ff |= 0x00000800
+0x00003bee: 74 64 00                                       TIME	0x0064
+0x00003bf1: 75 05                                          CONDITION	0x05
+0x00003bf3: 38                                             NOT
+0x00003bf4: 47 08 25 61 00 00 08 00 00                     ANDN_REG	R[0x612508] &= ~0x00000800
+0x00003bfd: 72                                             RESUME
+0x00003bfe: 48 08 25 61 00 00 04 00 00                     OR_REG	R[0x612508] |= 0x00000400
+0x00003c07: 74 64 00                                       TIME	0x0064
+0x00003c0a: 75 05                                          CONDITION	0x05
+0x00003c0c: 38                                             NOT
+0x00003c0d: 47 08 25 61 00 00 04 00 00                     ANDN_REG	R[0x612508] &= ~0x00000400
+0x00003c16: 72                                             RESUME
+0x00003c17: 48 08 25 61 00 00 02 00 00                     OR_REG	R[0x612508] |= 0x00000200
+0x00003c20: 74 64 00                                       TIME	0x0064
+0x00003c23: 75 05                                          CONDITION	0x05
+0x00003c25: 38                                             NOT
+0x00003c26: 47 08 25 61 00 00 02 00 00                     ANDN_REG	R[0x612508] &= ~0x00000200
+0x00003c2f: 72                                             RESUME
+0x00003c30: 48 08 25 61 00 00 01 00 00                     OR_REG	R[0x612508] |= 0x00000100
+0x00003c39: 74 64 00                                       TIME	0x0064
+0x00003c3c: 75 05                                          CONDITION	0x05
+0x00003c3e: 97 08 25 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612508] & ~0xfffff0ff += 0x00000100
+0x00003c4b: 72                                             RESUME
+0x00003c4c: 6e 08 25 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612508] &= 0xffffffbf |= 0x00000000
+0x00003c59: 71                                             DONE
+
+Display script at 0x62e7:
+0x000062e7: 5b a6 58                                       CALL	0x58a6
+0x000062ea: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x000062f3: 7a 98 c1 61 40 3a 3a 3a 3a                     ZM_REG	R[0x4061c198] = 0x3a3a3a3a
+0x000062fc: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00006305: 7a a0 c1 61 40 00 00 00 00                     ZM_REG	R[0x4061c1a0] = 0x00000000
+0x0000630e: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x0000631b: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00006328: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x00006335: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x00006342: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x0000634b: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00006354: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x0000635d: 5b 46 58                                       CALL	0x5846
+0x00006360: 5b c4 3b                                       CALL	0x3bc4
+0x00006363: 5b 6d 58                                       CALL	0x586d
+0x00006366: 71                                             DONE
+
+Display script at 0x6367:
+0x00006367: 5b b4 58                                       CALL	0x58b4
+0x0000636a: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x00006373: 7a 98 c1 61 40 3f 3f 3f 3f                     ZM_REG	R[0x4061c198] = 0x3f3f3f3f
+0x0000637c: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00006385: 7a a0 c1 61 40 08 08 08 08                     ZM_REG	R[0x4061c1a0] = 0x08080808
+0x0000638e: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x0000639b: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x000063a8: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x000063b5: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x000063c2: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000063cb: 7a 38 c0 61 40 11 11 00 00                     ZM_REG	R[0x4061c038] = 0x00001111
+0x000063d4: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x000063dd: 5b 46 58                                       CALL	0x5846
+0x000063e0: 5b c4 3b                                       CALL	0x3bc4
+0x000063e3: 5b 6d 58                                       CALL	0x586d
+0x000063e6: 71                                             DONE
+
+Display script at 0x63e7:
+0x000063e7: 5b c2 58                                       CALL	0x58c2
+0x000063ea: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x000063f3: 7a 98 c1 61 40 3d 3e 3f 3a                     ZM_REG	R[0x4061c198] = 0x3a3f3e3d
+0x000063fc: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00006405: 7a a0 c1 61 40 05 05 05 05                     ZM_REG	R[0x4061c1a0] = 0x05050505
+0x0000640e: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x0000641b: 6e b0 c1 61 40 ff 00 be ff 00 46 00 00         NV_REG	R[0x4061c1b0] &= 0xffbe00ff |= 0x00004600
+0x00006428: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x00006435: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x00006442: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x0000644b: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x00006454: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x0000645d: 5b 46 58                                       CALL	0x5846
+0x00006460: 5b c4 3b                                       CALL	0x3bc4
+0x00006463: 5b 6d 58                                       CALL	0x586d
+0x00006466: 71                                             DONE
+
+Display script at 0x648d:
+0x0000648d: 5b 98 58                                       CALL	0x5898
+0x00006490: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x00006499: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x000064a2: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x000064af: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 0a         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x0a0a0100
+0x000064bc: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 58         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x58000000
+0x000064c9: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000064d2: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x000064db: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x000064e4: 5b 46 58                                       CALL	0x5846
+0x000064e7: 5b 5a 3c                                       CALL	0x3c5a
+0x000064ea: 5b 6d 58                                       CALL	0x586d
+0x000064ed: 71                                             DONE
+
+Subroutine at 0x3c5a:
+0x00003c5a: 6e 88 25 61 00 bf ff ff ff 40 00 00 00         NV_REG	R[0x612588] &= 0xffffffbf |= 0x00000040
+0x00003c67: 52 8a fb 04                                    CR		C[0x8a] &= 0xfb |= 0x04
+0x00003c6b: 74 05 00                                       TIME	0x0005
+0x00003c6e: 6e 88 25 61 00 ff ef ff ff 00 10 00 00         NV_REG	R[0x612588] &= 0xffffefff |= 0x00001000
+0x00003c7b: 6e 88 25 61 00 ff f0 ff ff 00 08 00 00         NV_REG	R[0x612588] &= 0xfffff0ff |= 0x00000800
+0x00003c88: 74 64 00                                       TIME	0x0064
+0x00003c8b: 75 06                                          CONDITION	0x06
+0x00003c8d: 38                                             NOT
+0x00003c8e: 47 88 25 61 00 00 08 00 00                     ANDN_REG	R[0x612588] &= ~0x00000800
+0x00003c97: 72                                             RESUME
+0x00003c98: 48 88 25 61 00 00 04 00 00                     OR_REG	R[0x612588] |= 0x00000400
+0x00003ca1: 74 64 00                                       TIME	0x0064
+0x00003ca4: 75 06                                          CONDITION	0x06
+0x00003ca6: 38                                             NOT
+0x00003ca7: 47 88 25 61 00 00 04 00 00                     ANDN_REG	R[0x612588] &= ~0x00000400
+0x00003cb0: 72                                             RESUME
+0x00003cb1: 48 88 25 61 00 00 02 00 00                     OR_REG	R[0x612588] |= 0x00000200
+0x00003cba: 74 64 00                                       TIME	0x0064
+0x00003cbd: 75 06                                          CONDITION	0x06
+0x00003cbf: 38                                             NOT
+0x00003cc0: 47 88 25 61 00 00 02 00 00                     ANDN_REG	R[0x612588] &= ~0x00000200
+0x00003cc9: 72                                             RESUME
+0x00003cca: 48 88 25 61 00 00 01 00 00                     OR_REG	R[0x612588] |= 0x00000100
+0x00003cd3: 74 64 00                                       TIME	0x0064
+0x00003cd6: 75 06                                          CONDITION	0x06
+0x00003cd8: 97 88 25 61 00 ff f0 ff ff 00 01 00 00         ZM_MASK_ADD	R[0x612588] & ~0xfffff0ff += 0x00000100
+0x00003ce5: 72                                             RESUME
+0x00003ce6: 6e 88 25 61 00 bf ff ff ff 00 00 00 00         NV_REG	R[0x612588] &= 0xffffffbf |= 0x00000000
+0x00003cf3: 71                                             DONE
+
+Display script at 0x64ee:
+0x000064ee: 5b a6 58                                       CALL	0x58a6
+0x000064f1: 7a 18 c1 61 60 3a 3a 3a 3a                     ZM_REG	R[0x6061c118] = 0x3a3a3a3a
+0x000064fa: 7a 20 c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c120] = 0x00000000
+0x00006503: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00006510: 6e 0c c0 61 40 ff f0 f0 f0 00 01 0a 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x050a0100
+0x0000651d: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 48         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x48000000
+0x0000652a: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00006533: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x0000653c: 7a 18 c0 61 40 f8 5a 24 00                     ZM_REG	R[0x4061c018] = 0x00245af8
+0x00006545: 5b 46 58                                       CALL	0x5846
+0x00006548: 5b 5a 3c                                       CALL	0x3c5a
+0x0000654b: 5b 6d 58                                       CALL	0x586d
+0x0000654e: 71                                             DONE
+
+Display script at 0x654f:
+0x0000654f: 5b b4 58                                       CALL	0x58b4
+0x00006552: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x0000655b: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x00006564: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x00006571: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x0000657e: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x0000658b: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x00006594: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x0000659d: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x000065a6: 5b 46 58                                       CALL	0x5846
+0x000065a9: 5b 5a 3c                                       CALL	0x3c5a
+0x000065ac: 5b 6d 58                                       CALL	0x586d
+0x000065af: 71                                             DONE
+
+Display script at 0x65b0:
+0x000065b0: 5b c2 58                                       CALL	0x58c2
+0x000065b3: 7a 18 c1 61 60 3d 3e 3f 3a                     ZM_REG	R[0x6061c118] = 0x3a3f3e3d
+0x000065bc: 7a 20 c1 61 60 05 05 05 05                     ZM_REG	R[0x6061c120] = 0x05050505
+0x000065c5: 6e 30 c1 61 60 ff 00 be ff 00 46 00 00         NV_REG	R[0x6061c130] &= 0xffbe00ff |= 0x00004600
+0x000065d2: 6e 0c c0 61 40 ff f0 f0 f0 00 01 05 05         NV_REG	R[0x4061c00c] &= 0xf0f0f0ff |= 0x05050100
+0x000065df: 6e b8 c1 61 40 ff ff 3f 81 00 00 00 38         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x38000000
+0x000065ec: 7a 4c c1 61 60 00 00 00 00                     ZM_REG	R[0x6061c14c] = 0x00000000
+0x000065f5: 7a 38 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c038] = 0x00000000
+0x000065fe: 7a 18 c0 61 40 88 58 24 00                     ZM_REG	R[0x4061c018] = 0x00245888
+0x00006607: 5b 46 58                                       CALL	0x5846
+0x0000660a: 5b 5a 3c                                       CALL	0x3c5a
+0x0000660d: 5b 6d 58                                       CALL	0x586d
+0x00006610: 71                                             DONE
+
+Display script at 0x6611:
+0x00006611: 52 8a fb 00                                    CR		C[0x8a] &= 0xfb |= 0x00
+0x00006615: 5b 60 66                                       CALL	0x6660
+0x00006618: 71                                             DONE
+
+Display script at 0x665e:
+0x0000665e: 71                                             DONE
+
+Display script at 0x665f:
+0x0000665f: 71                                             DONE
+
+Display script at 0x6660:
+0x00006660: 6e 14 c0 61 40 ff ff 3f fa 00 00 c0 01         NV_REG	R[0x4061c014] &= 0xfa3fffff |= 0x01c00000
+0x0000666d: 74 05 00                                       TIME	0x0005
+0x00006670: 6e 14 c0 61 40 f7 ff ff ff 08 00 00 00         NV_REG	R[0x4061c014] &= 0xfffffff7 |= 0x00000008
+0x0000667d: 6e b8 c1 61 40 ff ff 3f 81 00 03 00 08         NV_REG	R[0x4061c1b8] &= 0x813fffff |= 0x08000300
+0x0000668a: 6e 00 23 61 40 ff ff 83 fc 00 00 00 00         NV_REG	R[0x40612300] &= 0xfc83ffff |= 0x00000000
+0x00006697: 71                                             DONE
+
+Display script at 0x681a:
+0x0000681a: 71                                             DONE
+
+Display script at 0x6c72:
+0x00006c72: 3a 00 39                                       GENERIC_CONDITION	0x00 0x39
+0x00006c75: 6e 1c 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x02121c] &= 0xffffffff |= 0x00000000
+0x00006c82: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x00006c8f: 7a 80 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c080] = 0x00000000
+0x00006c98: 7a 84 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c084] = 0x00000000
+0x00006ca1: 74 00 00                                       TIME	0x0000
+0x00006ca4: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x00006cad: 72                                             RESUME
+0x00006cae: 5b e2 67                                       CALL	0x67e2
+0x00006cb1: 71                                             DONE
+
+Subroutine at 0x67e2:
+0x000067e2: 5f 0c c1 61 60 00 01 40 ff 40 00 00 00 00 40 65
+0x000067f2: 61 80 fe bf 00 bf                              COPY_NV_REG	R[0x80616540] & ~0xbf00bffe = (R[0x6061c10c] >> 0x00) & 0x40ff4001 ^ 0x00000000
+0x000067f8: 3a 00 03                                       GENERIC_CONDITION	0x00 0x03
+0x000067fb: 5b 00 68                                       CALL	0x6800
+0x000067fe: 72                                             RESUME
+0x000067ff: 71                                             DONE
+
+Subroutine at 0x6800:
+0x00006800: 3a 07 01                                       GENERIC_CONDITION	0x07 0x01
+0x00006803: 38                                             NOT
+0x00006804: 6e 40 c1 61 60 fe ff ff ff 01 00 00 00         NV_REG	R[0x6061c140] &= 0xfffffffe |= 0x00000001
+0x00006811: 72                                             RESUME
+0x00006812: 5b 1e 79                                       CALL	0x791e
+0x00006815: 52 e8 df 00                                    CR		C[0xe8] &= 0xdf |= 0x00
+0x00006819: 71                                             DONE
+
+Subroutine at 0x791e:
+0x0000791e: 58 40 c0 61 40 10                              ZM_REG_SEQUENCE	0x10
+0x00007924: 00 00 00 00                                    		R[0x4061c040] = 0x00000000
+0x00007928: 0a 10 00 00                                    		R[0x4061c044] = 0x0000100a
+0x0000792c: 00 a0 40 00                                    		R[0x4061c048] = 0x0040a000
+0x00007930: 00 80 40 00                                    		R[0x4061c04c] = 0x00408000
+0x00007934: 00 80 40 00                                    		R[0x4061c050] = 0x00408000
+0x00007938: 00 80 40 00                                    		R[0x4061c054] = 0x00408000
+0x0000793c: 00 80 40 00                                    		R[0x4061c058] = 0x00408000
+0x00007940: 00 80 40 00                                    		R[0x4061c05c] = 0x00408000
+0x00007944: 00 20 00 00                                    		R[0x4061c060] = 0x00002000
+0x00007948: 32 10 80 00                                    		R[0x4061c064] = 0x00801032
+0x0000794c: 0a 90 80 00                                    		R[0x4061c068] = 0x0080900a
+0x00007950: 00 80 80 00                                    		R[0x4061c06c] = 0x00808000
+0x00007954: 00 80 80 00                                    		R[0x4061c070] = 0x00808000
+0x00007958: 00 80 80 00                                    		R[0x4061c074] = 0x00808000
+0x0000795c: 00 80 80 00                                    		R[0x4061c078] = 0x00808000
+0x00007960: 00 80 80 00                                    		R[0x4061c07c] = 0x00808000
+0x00007964: 71                                             DONE
+
+Display script at 0x6e0e:
+0x00006e0e: 5b f3 78                                       CALL	0x78f3
+0x00006e11: 3a 07 01                                       GENERIC_CONDITION	0x07 0x01
+0x00006e14: 38                                             NOT
+0x00006e15: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x00006e22: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x00006e2b: 71                                             DONE
+
+Subroutine at 0x78f3:
+0x000078f3: 6e 40 65 61 80 fe ff ff ff 00 00 00 00         NV_REG	R[0x80616540] &= 0xfffffffe |= 0x00000000
+0x00007900: 71                                             DONE
+
+Display script at 0x71b2:
+0x000071b2: 3a 00 39                                       GENERIC_CONDITION	0x00 0x39
+0x000071b5: 6e 1c 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x02121c] &= 0xffffffff |= 0x00000000
+0x000071c2: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x000071cf: 7a 80 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c080] = 0x00000000
+0x000071d8: 7a 84 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c084] = 0x00000000
+0x000071e1: 74 00 00                                       TIME	0x0000
+0x000071e4: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x000071ed: 72                                             RESUME
+0x000071ee: 5b e2 67                                       CALL	0x67e2
+0x000071f1: 71                                             DONE
+
+Display script at 0x734e:
+0x0000734e: 5b f3 78                                       CALL	0x78f3
+0x00007351: 3a 07 01                                       GENERIC_CONDITION	0x07 0x01
+0x00007354: 38                                             NOT
+0x00007355: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x00007362: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x0000736b: 71                                             DONE
+
+Display script at 0x76f2:
+0x000076f2: 3a 00 39                                       GENERIC_CONDITION	0x00 0x39
+0x000076f5: 6e 1c 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x02121c] &= 0xffffffff |= 0x00000000
+0x00007702: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x0000770f: 7a 80 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c080] = 0x00000000
+0x00007718: 7a 84 c0 61 40 00 00 00 00                     ZM_REG	R[0x4061c084] = 0x00000000
+0x00007721: 74 00 00                                       TIME	0x0000
+0x00007724: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x0000772d: 72                                             RESUME
+0x0000772e: 5b e2 67                                       CALL	0x67e2
+0x00007731: 71                                             DONE
+
+Display script at 0x788e:
+0x0000788e: 5b f3 78                                       CALL	0x78f3
+0x00007891: 3a 07 01                                       GENERIC_CONDITION	0x07 0x01
+0x00007894: 38                                             NOT
+0x00007895: 6e 34 12 02 00 ff ff ff ff 00 00 00 00         NV_REG	R[0x021234] &= 0xffffffff |= 0x00000000
+0x000078a2: 7a 04 d6 00 00 00 00 00 00                     ZM_REG	R[0x00d604] = 0x00000000
+0x000078ab: 71                                             DONE
+
+Display script at 0x78f1:
+0x000078f1: 71                                             DONE
+
+Display script at 0x78f2:
+0x000078f2: 71                                             DONE
+
+Display script at 0x78f3:
+0x000078f3: 6e 40 65 61 80 fe ff ff ff 00 00 00 00         NV_REG	R[0x80616540] &= 0xfffffffe |= 0x00000000
+0x00007900: 71                                             DONE
+
+Condition table at 0x3fcc: 7 conditions:
+0x00003fcc: 30 c0 61 40 00 00 00 10 00 00 00 00            [0x00] R[0x4061c030] & 0x10000000 == 0x00000000
+0x00003fd8: 08 23 61 00 80 00 00 00 80 00 00 00            [0x01] R[0x612308] & 0x00000080 == 0x00000080
+0x00003fe4: 88 23 61 00 80 00 00 00 80 00 00 00            [0x02] R[0x612388] & 0x00000080 == 0x00000080
+0x00003ff0: 08 24 61 00 80 00 00 00 80 00 00 00            [0x03] R[0x612408] & 0x00000080 == 0x00000080
+0x00003ffc: 88 24 61 00 80 00 00 00 80 00 00 00            [0x04] R[0x612488] & 0x00000080 == 0x00000080
+0x00004008: 08 25 61 00 80 00 00 00 80 00 00 00            [0x05] R[0x612508] & 0x00000080 == 0x00000080
+0x00004014: 88 25 61 00 80 00 00 00 80 00 00 00            [0x06] R[0x612588] & 0x00000080 == 0x00000080
+
+IO Flag Condition table at 0x4038: 0 conditions:
+
+Unknown PM major version 94
+PM_Mode table at 0x673c9. Version 0. RamCFG 0xff. Info_length 0.
+Version unknown
+Header:
+0x000673c9: c0 74 04 48 01 70 08 49 8b 44                  
+0 performance levels
+
+Voltage map table at 0x6aa01. Version 4c.
+Header:
+0x0006aa01: 4c 8b 74 24 48 4c 8b 7c 24 50 48 83 c4 58 c3 66 41 83 7f 06 f1 0f 84 69 ff ff ff 3c 06 0f 84 61 ff ff ff 90 66 66 2e 0f 1f 84 00 00 00 00 00 49 83 c5 04 83 e5 01 0f 84 f3 fe ff ff 48 8b 6c 24 30 4c 8b 64 24 38 4c 8b 6c 24 40 45 31 ff eb a8 0f 1f 80 00 00 00 00 0f b6 16 31 c0 48 85 d2 0f 84 8a 00 00 00 0f b6 46 01 84 c0 0f 84 34 02 00 00 48 c1 e2 04 48 01 c2 48 8b 04 24 0f b6 40 02 84 c0 0f 84 34 02 00 00 48 c1 e2
+
+-- ID = 0, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 1, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 2, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 3, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 4, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 5, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 6, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 7, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 8, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 9, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 10, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 11, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 12, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 13, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 14, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 15, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 16, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 17, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 18, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 19, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 20, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 21, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 22, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 23, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 24, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 25, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 26, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 27, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 28, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 29, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 30, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 31, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 32, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 33, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 34, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+-- ID = 35, voltage_min = 0, voltage_max = 0, volt = 0 [µV]
+
+Timing table at 0x693fc. Version 0.
+Header:
+0x000693fc: 00 48 c1 e2 02 48 39 c2 0f 82                  
+
+0 entries
+Timing mapping table at 0x67876. Version 65.
+Header:
+0x00067876: 65 00 00 31 c0 f6 85 07 fb ff                  
+
+

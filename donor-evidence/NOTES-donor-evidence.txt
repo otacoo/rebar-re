@@ -1,0 +1,25 @@
+# donor-evidence — collection notes (agent-run, 2026-09-11)
+
+Card state at collection: 12 GB board flashed with donor `234583-full-2mb.bin`
+(CH341A test), display via iGPU, `nvidia` driver bound but `nvidia-smi` reports
+"No devices were found" (recorded as empty `nvidia-smi-bar1-donor.txt` —
+matches commands.ini "fine" fallback).
+
+Collected WITHOUT sudo (agent has no terminal for the password):
+- `boot-mode.txt` (UEFI-OK), `lspci-ids-donor.txt`, `lspci-driver-donor.txt`
+- `sysfs-resource-donor.txt` — BAR1 = 0x7c00000000-0x7dffffffff = **8 GB** ✓
+- `resize-bitmaps-donor.txt` — resource1_resize = **0x3fc0**, bits 6-13
+  (64 MB…8 GB, bit13 = 8 GB): exact mirror image of stock 0x1c0 ✓
+- `bitmap-decode-donor.txt`, `nvidia-smi-bar1-donor.txt` (empty, see above)
+
+STILL NEEDED — one file (needs your sudo password):
+```
+cd ~/donor-evidence
+sudo dmesg | grep -i -E "pci 0000:01:00|bar|rebar|above" | tee dmesg-bar-donor.txt
+```
+Then re-copy the folder to this stick (it is already copied once, without the
+dmesg file above).
+
+UPDATE: `lspci-bar-donor.txt` + `lspci-0100-full-donor.txt` were already present
+(sudo-run earlier today) and confirm the expectation: BAR 1 current 8 GB,
+supported 64 MB…8 GB; Region 1 8 G prefetchable above 4G.

@@ -1,0 +1,10 @@
+# Local / generated artifacts — never publish (may contain machine-local paths)
+@@OUT@@
+@@OUT@@/
+mcp-out
+mcp-out/
+idalib-mcp.err
+idalib-mcp.log
+idalib-stdio.err
+# IDA Pro databases (regenerable via idat.exe -B; large)
+*.i64
