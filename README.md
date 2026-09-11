@@ -25,12 +25,15 @@ flashed via CH341A enumerates with BAR1 8 GB (`0x3fc0`, exact mirror of stock
 `0x1c0`) but 0 MB VRAM (6 GB-tuned training fails on 12 GB chips). Two
 hybrids followed. Legacy-transplant (`94.06.19.00.66` init + the board's own
 display, power, and 12 GB tables, 17 checks green) could not be written by any
-software flasher — all reject *any* modified byte — so it was programmed with
-a CH341A (byte-exact verify) and the board refused to POST. EFI-swap (stock
-legacy + donor EFI, no pointer edits needed, all checksums green) POSTs and
-boots but trains 0 MB with dead fans and still 256 MB BAR1 — proving EFI
-alone carries neither training nor BAR. Factory restored both times (second
-time via software, since the card enumerated); card healthy.
+software flasher — all reject *any* modified byte, and the patched nvflashk
+bypass reaches only the second, Falcon-side integrity gate — so it was
+programmed with a CH341A (byte-exact verify) and the board refused to POST.
+EFI-swap (stock legacy + donor EFI, all checksums green) POSTs and boots but
+trains 0 MB with dead fans and still 256 MB BAR1 — proving EFI alone carries
+neither training nor BAR. Two minimal legacy probes (1 byte, then the full
+29 B donor table around the consumed `@0x1a17` byte) both no-POSTed,
+exhausting the table avenue: donor init values are incompatible with the
+stock surroundings. Factory restored every time; card healthy.
 
 ## Layout
 
@@ -58,6 +61,10 @@ time via software, since the card enumerated); card healthy.
 | `probe-R1-minimal.rom` | `4275aa7ae40ba67183000e45f704c799` | 999424 | Version-fields-only probe |
 | `probe-R2-noversion.rom` | `8a476a4819c4f68ddb7239744961e35f` | 999424 | Hybrid minus version changes |
 | `probe-R3-btoken.rom` | `4875f97377f4a6e1e4716e05c18f0a3c` | 999424 | Fully version-consistent probe |
+| `probe-P1-1a17.rom` | `ca5592cbdba7529575ed4b62b6bee068` | 999424 | Single-byte probe `@0x1a17 F0→E8` (no POST) |
+| `probe-P1-1a17-full-2mb.bin` | `e12bae1275d158ca0b58fd42ed9097bf` | 2097152 | Programmed Probe A image (read-back-verified) |
+| `probe-PB-19FE-table.rom` | `9e943591a1d8d97c16480d32aa3ce743` | 999424 | Full 29 B donor-table probe (no POST) |
+| `probe-PB-19FE-table-full-2mb.bin` | `8bcfb606aa3f8165cb4ec3cc8ed7abc2` | 2097152 | Programmed Probe B image (read-back-verified) |
 | `GA106.pci.rom` | `75791ca2e1663c4c2e0cab760d40125d` | 156672 | Carved PCI image, stock |
 | `234583.pci.rom` | `d0d96c2f87bf2582f4679e9e4439b8d1` | 158208 | Carved PCI image, donor |
 | `dumpA.bin` | `5a40561dbd46c11d78ca2fcde5563464` | 2097152 | Full-chip CH341A dump #1 |
@@ -98,8 +105,11 @@ time via software, since the card enumerated); card healthy.
 
 ## Status
 
-Closed, card healthy on factory firmware (`591.59 P8`, 0%, 31 °C, 9.21 W,
-12 GB). See `REBAR_FINDINGS.md` §9 + Round 4 for the full negative result.
+Closed for good, card healthy on factory firmware. Five images programmed
+(stock excluded): donor 8 GB/0 MB, EFI-swap 256 MB/0 MB, legacy-hybrid /
+Probe A / Probe B no-POST. Large-BAR + 12 GB never observed together; every
+donor-init byte in stock context killed POST. See `REBAR_FINDINGS.md` Round 5
+for the closing verdict.
 
 ## Possible future avenues (not attempted)
 

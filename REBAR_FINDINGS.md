@@ -435,3 +435,48 @@ identical-content path proven) since the card enumerates — no disassembly
 needed. Cold boot verified healthy: `591.59 P8`, 0% util, 31 °C, 9.21 W,
 12 GB back. Campaign CLOSED with card intact. The large-BAR + 12 GB
 combination was never observed in any tested image.
+
+## Round 5 — minimal legacy probes: one byte and full table both no-POST (closed for good)
+
+Motivation: EFI-swap proved EFI alone carries neither training nor BAR, so
+the delta must involve legacy data. Target: the `19FE` port-pattern table,
+whose consumed byte `@0x1a17` (`F0` stock / `E8` donor) feeds the shared
+walker `0x2060` (`LEA SI,[0x1a17]` + `DI=0x20cc` callback + `CALL 0x2060`;
+`BSF` bit-iteration over set bits; `F0→E8` = bit 4 → bit 3). Mechanism
+decoded via IDA (x86-16 real mode) with capstone cross-check: `19DC`
+indexed-port writer, `2060` walker, `20CC` `CS:` jump-table dispatch, and
+DCB-following `0x2138` (`cs:[0x58D2]` stock vs `cs:[0x5952]` donor — the
+framework reads the image-local DCB, so transplants kept ours).
+
+Probe A (`roms/probe-P1-1a17.rom`, 999,424 B, MD5 `ca5592cb…`;
+`probe-P1-1a17-full-2mb.bin`, MD5 `e12bae12…`): stock + 2 bytes (`0xAE17`
+`F0→E8`, flex `0x191FF 0x80→0x88`), both sums `00`. Software first: stock
+nvflashk refuses (`Invalid firmware image` on an identical version/ID
+match); patched nvflashk passes host validation, then dies at Falcon HALT —
+the patch's FIRST modified-write test: two independent layers (host gate +
+Falcon-side integrity gate), software path for modified bytes closed on both
+tools. EEPROM verified untouched afterward (read-back `10865ee4…` vs stock
+`999de8af…` = 2,359 B of runtime-log drift only: RMA `@0x4120`, counter
+`@0xC1088`, tail telemetry above `0xC7A00`; zero diffs in both PCI spans).
+CH341A program + byte-exact verify → **no POST**.
+
+Probe B (`roms/probe-PB-19FE-table.rom`, MD5 `9e943591…`;
+`probe-PB-19FE-table-full-2mb.bin`, MD5 `8bcfb606…`): full 29 B donor table
+`[0x19FE,0x1A1B)` = 11 content bytes + flex (`0x80→0xD8`), GA `LEA`/code
+untouched, both sums `00`. Hypothesis: A died from 1-of-13 incoherence; the
+self-consistent donor set might POST. CH341A byte-exact → **no POST**.
+Coherence dead with it: donor values are incompatible with the stock
+surroundings, not with each other.
+
+Interpretation: a BAR-size selector would not hang POST, but pin/display
+init would. The `19FE` table is POST-critical init data — the wrong target
+for BAR, and the avenue is exhausted, not just the byte.
+
+Scoreboard, all programmed images: stock POSTs (256 MB / 12 GB); donor
+POSTs (8 GB / 0 MB); EFI-swap POSTs (256 MB / 0 MB, fans dead);
+legacy-hybrid, Probe A, Probe B: no POST. Large-BAR + 12 GB was never
+observed. Every donor-init byte placed in stock context killed POST (3×).
+
+Verdict: firmware-probe campaign CLOSED FOR GOOD. Card returned to factory
+firmware via the routine CH341A path. The only remaining path is external
+and zero-risk: a vendor 12 GB ReBAR image, if one ever surfaces.
