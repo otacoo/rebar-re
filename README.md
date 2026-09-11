@@ -111,19 +111,19 @@ Probe A / Probe B no-POST. Large-BAR + 12 GB never observed together; every
 donor-init byte in stock context killed POST. See `REBAR_FINDINGS.md` Round 5
 for the closing verdict.
 
-## Possible future avenues (not attempted)
+## Possible future avenues (verdicts at close)
 
-1. **Minimal legacy PCIe delta.** Keep the POST-proven stock legacy path
-   (zero TRAIN at `0xE33B/0xE3AC`, 12 GB `M TYPE`, stock tail) and port only
-   the BAR advertisement: prime `@0x1a17` table byte (`F0→E8`), `7E00` RMW
-   mass, `2011/274F/228F/0DBA/15F5/288F` init framework, or the NVINIT/HWSQ
-   scripts behind `BIT I @0x293`. One variable per CH341A cycle, `lspci`
-   bitmap (`0x1c0` vs large) as the readout. Best yield-to-risk of the three.
-2. **EFI decompress + merge.** Donor EFI trains 6 GB and fails 12 GB; stock
-   EFI trains 12 GB but caps BAR. Decompress both EFI images (compression
-   type 1), disassemble the x64 GOP, and merge donor BAR code with stock
-   training. Hard: images are 99.5% different compressed bytes with no
-   same-size swap available.
-3. **Vendor 12 GB ReBAR image.** No public `2520` 12 GB ReBAR-era image
-   exists (all customs share the pre-ReBAR base). The only zero-risk path is
-   the board vendor shipping one.
+1. **Minimal legacy PCIe delta — ATTEMPTED, CLOSED.** The prime `@0x1a17`
+   table byte (`F0→E8`) went first as Probe A (no-POST), then the full 29 B
+   donor table as Probe B (no-POST, coherence dead). Remaining sub-targets
+   (`7E00` RMW mass, `2011/274F/228F/0DBA/15F5/288F` framework, NVINIT/HWSQ
+   scripts behind `BIT I @0x293`) sit in the same failed class — donor init
+   values in stock context — and were not pursued. See Round 5.
+2. **EFI decompress + merge — NOT ATTEMPTED.** Donor EFI trains 6 GB and
+   fails 12 GB; stock EFI trains 12 GB but caps BAR. Merging them means
+   decompressing both images (compression type 1) and operating on the x64
+   GOP with no triangulation map. Documented for others; judged lower yield
+   than the probe path that was tried.
+3. **Vendor 12 GB ReBAR image — STILL OPEN, EXTERNAL.** No public `2520`
+   12 GB ReBAR-era image exists (all customs share the pre-ReBAR base). The
+   only zero-risk path is the board vendor shipping one.
