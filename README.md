@@ -13,8 +13,8 @@ validation, programming both via CH341A, and recovering the card to factory,
 healthy, twice. Published so the analysis, methods, and negative results are
 reusable.
 
-Start here: `REBAR_FINDINGS.md` (findings) → `docs/PhaseE-Flash-Checklist.md`
-(flash campaign log) → `docs/hybrid-verify.md` (legacy-hybrid verification).
+Start here: [REBAR_FINDINGS.md](REBAR_FINDINGS.md) (findings) → [docs/PhaseE-Flash-Checklist.md](docs/PhaseE-Flash-Checklist.md)
+(flash campaign log) → [docs/hybrid-verify.md](docs/hybrid-verify.md) (legacy-hybrid verification).
 
 ## Result in one paragraph
 
