@@ -4,6 +4,9 @@
 > This is a post-mortem of a reverse engineering attempt of a VBIOS to enable *ReBAR* in a 3060 Frankenstein card, which was **UNSUCCESSFUL**.\
 > All files created using GLM 5.3 Flash, with a bit of Muse Spark 1.3 in-between.\
 > Some avenues are still open / unexplored, but for now this is what we have.
+>
+> **Update (2026-12): ReBAR now works on this card without a VBIOS flash:** Use [`physicsdolphin/nv-uefi-unlocker`](https://github.com/physicsdolphin/nv-uefi-unlocker)
+> This tool unlocks the card's shipped-half-rate FP16/BF16/TF32 tensor paths as well as enables ReBAR.
 
 A laptop RTX 3060 die (`10DE:2520`) on a custom desktop PCB with 12 GB GDDR6
 ships with a driver that works — but without Resizable BAR. This repo
